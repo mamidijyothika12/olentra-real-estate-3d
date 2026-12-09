@@ -1,0 +1,1 @@
+Add licensed equirectangular 2:1 panorama images as living.jpg and bedroom.jpg in this folder (public/panorama).
